@@ -4,6 +4,9 @@ Changelog
 in development
 --------------
 
+Fixed
+~~~~~
+* Fix ``TypeError`` when displaying help for actions whose parameters have no ``description`` key. #6375
 
 3.9.0 - October 10, 2025
 ------------------------
